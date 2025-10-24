@@ -1,0 +1,2 @@
+# prediction_comparison_method
+一些常见的参数检验、非参数检验的预测结果比较方法
